@@ -25,8 +25,8 @@ $("#needy-button").click(function () {
 
 
     console.log(count);
-    console.log(arrayPosition);
-    console.log(currentMood);
+        console.log(arrayPosition);
+        console.log(currentMood);
     
 
 });

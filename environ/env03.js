@@ -1,50 +1,23 @@
-let environmentTitle = "Kidnapping";
+let environmentTitle = "The Head on the Door";
 
-let environmentElements = ["webs", "dust", "stormy clouds", "half-open windows"];
+let environmentElements = ["Smith", "Gallup", "Porl"];
 
 let mainEntity = {
-    name: "SpiderMan",
-    type: "Candy Striped Legs",
-    mood: "Swift and Creepy",
+    name: "The Cure",
+    type: "soft border",
+    mood: "sad",
     isMoving: true,
     favoriteElement: environmentElements[1]
 };
 
-let buttonText = "you fractured me.";
-
-
-$("#dust-button").click( function() {
-    //what to do when the button is clicked
-    
-    buttonimg = "<img src='" + mainEntity.favoriteElement +"creepyeye.png'>";
-
-
-    $("#dust-button").html( buttonimg );
-     
-    $("body").css("background-color",);
-    
-    $("body").css("size", "20px")
-
+$("#show-clues").click(function() {
+    $("#environment-output").html(environmentElements);
 });
 
+let clueNumber = 0;
 
-$( "#eye-button" ).click( function() {
+$("#show-clues").click(function() {
+    $("#environment-output").html(environmentElements[clueNumber]);
 
-    let message = "<p> you fractured me. </p>";
-
-    $("#eye-button").html( message );
-
-    $("body").css("background-color", "black");
-
-    $("body").css("text-color", "blue ");
-
-});
-
-$( "#stormyclouds-button" ).click( function() {
-
-    buttonimg = "<img src='" + mainEntity.favoriteElement +"stormycloudsflower.png'>";
-
-    $("#stormyclouds-button").html( buttonimg );
-    
-
+    clueNumber = clueNumber + 1;
 });
